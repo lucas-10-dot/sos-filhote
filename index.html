@@ -108,7 +108,8 @@ document.addEventListener('DOMContentLoaded', function(){
   .expressoes figcaption{font-size:.85rem;color:#4B5563;margin-top:6px;font-weight:600}
   /* comparacao */
   .comp{max-width:580px;margin:20px auto 0;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.09)}
-  .comp div{display:flex;justify-content:space-between;gap:10px;padding:14px 18px;border-bottom:1px solid #F3F4F6}
+  .comp div{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid #F3F4F6}
+  .comp b{white-space:nowrap;text-align:right;min-width:110px;font-variant-numeric:tabular-nums}
   .comp div:last-child{border-bottom:none;background:var(--green-bg);font-weight:800;color:var(--teal-dark);font-size:1.05rem}
   /* oferta */
   .oferta{background:linear-gradient(180deg,var(--teal-dark),var(--teal-deep));color:#fff}
@@ -158,9 +159,10 @@ document.addEventListener('DOMContentLoaded', function(){
     .bloco p{font-size:.9rem;line-height:1.45}
     .expressoes figure{width:104px}
     .expressoes img{width:104px;height:130px}
-    .comp div{padding:12px 14px;font-size:.92rem;align-items:center}
-    .comp div span:last-child{white-space:nowrap;font-weight:700}
+    .comp div{padding:12px 14px;font-size:.92rem;gap:10px}
+    .comp b{min-width:96px;font-size:.92rem}
     .comp div:last-child{font-size:.98rem}
+    .comp div:last-child b{font-size:.98rem}
     .oferta .caixa{padding:20px 16px}
     .oferta .caixa h3{font-size:1.12rem;line-height:1.35}
     .oferta .valor{font-size:2.3rem}
